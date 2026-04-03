@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/overlay_bg">
+
+    <!-- Drag handle row -->
+    <LinearLayout
+        android:id="@+id/drag_handle"
+        android:layout_width="match_parent"
+        android:layout_height="36dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="8dp"
+        android:background="#CC1976D2">
+
+        <View
+            android:layout_width="4dp"
+            android:layout_height="20dp"
+            android:background="#80FFFFFF"
+            android:layout_marginEnd="2dp" />
+        <View
+            android:layout_width="4dp"
+            android:layout_height="20dp"
+            android:background="#80FFFFFF"
+            android:layout_marginEnd="2dp" />
+        <View
+            android:layout_width="4dp"
+            android:layout_height="20dp"
+            android:background="#80FFFFFF" />
+
+        <TextView
+            android:id="@+id/tv_target_app"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="8dp"
+            android:textColor="#EEFFFFFF"
+            android:textSize="11sp"
+            android:maxLines="1"
+            android:ellipsize="end"
+            android:text="App Control" />
+
+        <ImageButton
+            android:id="@+id/fab_toggle"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:background="@null"
+            android:src="@drawable/ic_control"
+            android:contentDescription="Toggle panel"
+            android:tint="@color/white" />
+
+    </LinearLayout>
+
+    <!-- Expanded controls panel -->
+    <LinearLayout
+        android:id="@+id/expanded_panel"
+        android:layout_width="180dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#EE1565C0"
+        android:padding="8dp"
+        android:visibility="gone">
+
+        <!-- Row 1: Back, Home, Recents -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="6dp">
+
+            <ImageButton
+                android:id="@+id/btn_back"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:background="@drawable/btn_overlay_bg"
+                android:src="@android:drawable/ic_media_previous"
+                android:tint="@color/white"
+                android:contentDescription="Back"
+                android:layout_marginEnd="4dp" />
+
+            <ImageButton
+                android:id="@+id/btn_home"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:background="@drawable/btn_overlay_bg"
+                android:src="@android:drawable/ic_menu_today"
+                android:tint="@color/white"
+                android:contentDescription="Home"
+                android:layout_marginEnd="4dp" />
+
+            <ImageButton
+                android:id="@+id/btn_recents"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:background="@drawable/btn_overlay_bg"
+                android:src="@android:drawable/ic_menu_recent_history"
+                android:tint="@color/white"
+                android:contentDescription="Recents" />
+
+        </LinearLayout>
+
+        <!-- Row 2: Scroll up, Scroll down -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="6dp">
+
+            <ImageButton
+                android:id="@+id/btn_scroll_up"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:background="@drawable/btn_overlay_bg"
+                android:src="@android:drawable/arrow_up_float"
+                android:tint="@color/white"
+                android:contentDescription="Scroll Up"
+                android:layout_marginEnd="4dp" />
+
+            <ImageButton
+                android:id="@+id/btn_scroll_down"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:background="@drawable/btn_overlay_bg"
+                android:src="@android:drawable/arrow_down_float"
+                android:tint="@color/white"
+                android:contentDescription="Scroll Down" />
+
+        </LinearLayout>
+
+        <!-- Row 3: Swipe up, Swipe down -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="6dp">
+
+            <ImageButton
+                android:id="@+id/btn_swipe_up"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:background="@drawable/btn_overlay_bg"
+                android:src="@android:drawable/arrow_up_float"
+                android:tint="#AAFFFFFF"
+                android:contentDescription="Swipe Up"
+                android:layout_marginEnd="4dp" />
+
+            <ImageButton
+                android:id="@+id/btn_swipe_down"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:background="@drawable/btn_overlay_bg"
+                android:src="@android:drawable/arrow_down_float"
+                android:tint="#AAFFFFFF"
+                android:contentDescription="Swipe Down" />
+
+        </LinearLayout>
+
+        <!-- Row 4: Notifications, Open App, Close -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/btn_notifications"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:background="@drawable/btn_overlay_bg"
+                android:src="@android:drawable/ic_menu_info_details"
+                android:tint="@color/white"
+                android:contentDescription="Notifications"
+                android:layout_marginEnd="4dp" />
+
+            <ImageButton
+                android:id="@+id/btn_open_app"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:background="@drawable/btn_overlay_bg"
+                android:src="@android:drawable/ic_menu_manage"
+                android:tint="@color/white"
+                android:contentDescription="Open Control App"
+                android:layout_marginEnd="4dp" />
+
+            <ImageButton
+                android:id="@+id/btn_close"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:background="@drawable/btn_overlay_bg"
+                android:src="@android:drawable/ic_menu_close_clear_cancel"
+                android:tint="#FFAABB"
+                android:contentDescription="Close Overlay" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>
