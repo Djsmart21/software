@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mobile App Control</string>
+    <string name="accessibility_service_label">App Control Service</string>
+    <string name="accessibility_service_description">
+        Mobile App Control uses this service to interact with other apps on your device.
+        It can simulate touches, swipes, button presses, and navigate app UIs.
+        This allows the floating overlay panel and remote-control features to work.
+    </string>
+</resources>
